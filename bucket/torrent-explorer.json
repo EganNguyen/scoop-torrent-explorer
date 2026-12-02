@@ -1,20 +1,30 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Search, approve and download authorized torrents, with a builtin mpv player",
   "homepage": "https://github.com/EganNguyen/torrent-explorer-release",
   "license": "Freeware",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/EganNguyen/torrent-explorer-release/releases/download/v0.2.0/TorrentExplorer-Windows-amd64.zip",
-      "hash": "b46aafd365912850ed16ff61a6eef00a750543df0de62aa027e7296aa10e49ab"
+      "url": "https://github.com/EganNguyen/torrent-explorer-release/releases/download/v0.2.1/TorrentExplorer-Windows-amd64.zip",
+      "hash": "418d876957cc92d10e672d21005b286970aef6e294a2cd44f687941d018909ad"
     },
     "arm64": {
-      "url": "https://github.com/EganNguyen/torrent-explorer-release/releases/download/v0.2.0/TorrentExplorer-Windows-arm64.zip",
-      "hash": "3b2352d7cb537599160ba24207316e2b3511c39ecbbd925427c5f2e30bb5b401"
+      "url": "https://github.com/EganNguyen/torrent-explorer-release/releases/download/v0.2.1/TorrentExplorer-Windows-arm64.zip",
+      "hash": "e1d2bd5dc64715d361a4b572c5f2343801e91243a736a89cc27f2493c7855d4a"
     }
   },
-  "bin": [["TorrentExplorer.exe", "torrent-explorer"]],
-  "shortcuts": [["TorrentExplorer.exe", "Torrent Explorer"]],
+  "bin": [
+    [
+      "TorrentExplorer.exe",
+      "torrent-explorer"
+    ]
+  ],
+  "shortcuts": [
+    [
+      "TorrentExplorer.exe",
+      "Torrent Explorer"
+    ]
+  ],
   "checkver": {
     "github": "https://github.com/EganNguyen/torrent-explorer-release"
   },
